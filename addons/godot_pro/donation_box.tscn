@@ -1,0 +1,72 @@
+[gd_scene format=3 uid="uid://cmxoqh3fx5624"]
+
+[ext_resource type="Script" uid="uid://c8eui1u8a3plb" path="res://addons/godot_pro/donation_box.gd" id="1_s12ig"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_s12ig"]
+
+[node name="DonationBox" type="Popup" unique_id=1892932315]
+oversampling_override = 1.0
+title = "Activate Godot Pro"
+size = Vector2i(400, 200)
+visible = true
+unresizable = false
+borderless = false
+always_on_top = true
+script = ExtResource("1_s12ig")
+
+[node name="Panel" type="Panel" parent="." unique_id=1884089654]
+unique_name_in_owner = true
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="Panel" unique_id=1519170336]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 32
+theme_override_constants/margin_top = 32
+theme_override_constants/margin_right = 32
+theme_override_constants/margin_bottom = 32
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Panel/MarginContainer" unique_id=701055383]
+layout_mode = 2
+theme_override_constants/separation = 16
+alignment = 2
+
+[node name="Details" type="RichTextLabel" parent="Panel/MarginContainer/VBoxContainer" unique_id=482506914]
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxEmpty_s12ig")
+bbcode_enabled = true
+text = "Your Godot Pro version is not activated.
+Please activate now to access all features."
+fit_content = true
+autowrap_mode = 0
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Donate" type="Button" parent="Panel/MarginContainer/VBoxContainer" unique_id=1280017711]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 4
+text = "Activate Now!"
+
+[node name="Control" type="Control" parent="Panel/MarginContainer/VBoxContainer" unique_id=1018701745]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="DisableText" type="RichTextLabel" parent="Panel/MarginContainer/VBoxContainer" unique_id=239649745]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxEmpty_s12ig")
+bbcode_enabled = true
+text = "Alternatively, you can [url]disable[/url] the addon."
+fit_content = true
+autowrap_mode = 0
+horizontal_alignment = 1
+vertical_alignment = 1
